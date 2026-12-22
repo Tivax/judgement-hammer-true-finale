@@ -1,0 +1,5 @@
+{
+  "item.mace.smash_air":          { "replace": true, "sounds": [ "judgement_hammer:hammer_smash_1", "judgement_hammer:hammer_smash_2", "judgement_hammer:hammer_smash_3" ] },
+  "item.mace.smash_ground":       { "replace": true, "sounds": [ "judgement_hammer:hammer_smash_1", "judgement_hammer:hammer_smash_2", "judgement_hammer:hammer_smash_3" ] },
+  "item.mace.smash_ground_heavy": { "replace": true, "sounds": [ "judgement_hammer:hammer_smash_1", "judgement_hammer:hammer_smash_2", "judgement_hammer:hammer_smash_3" ] }
+}
